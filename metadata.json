@@ -1,0 +1,8 @@
+{
+  "name": "Remix MYRA",
+  "description": "Android voice assistant using Gemini Live WebSockets for low-latency, human-like conversations and high-performance native audio processing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
